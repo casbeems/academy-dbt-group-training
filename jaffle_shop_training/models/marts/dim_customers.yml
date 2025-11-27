@@ -1,0 +1,32 @@
+version: 2
+
+models:
+  - name: dim_customers
+    description: Customer dimension table with one row per customer
+    columns:
+      - name: customer_id
+        description: Primary key for customers
+        data_tests:
+          - not_null
+          - unique
+      - name: first_name
+        description: Customer's first name
+      
+      - name: last_name
+        description: Customer's last name
+      
+      - name: email
+        description: Customer's email address
+      
+      - name: first_order_date
+        description: Date of the customer's first order
+        data_type: date
+      
+      - name: most_recent_order_date
+        description: Date of the customer's most recent order
+        data_type: date
+      
+      - name: number_of_orders
+        description: Total count of orders placed by the customer
+        data_type: int64
+      
